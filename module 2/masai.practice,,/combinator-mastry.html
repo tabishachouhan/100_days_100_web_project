@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Combinators Example</title>
+  <link rel="stylesheet" href="styles.css"> <!-- Optional: external CSS -->
+  <style>
+   
+    main p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    
+    nav > ul > li {
+      display: inline;
+      margin-right: 15px;
+      border-bottom: 2px solid #007acc;
+    }
+
+    
+    nav + h2 {
+      color: #0055aa;
+      font-size: 24px;
+    }
+
+    
+    article h3 ~ p {
+      font-style: italic;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav>
+    <ul>
+      <li>Home</li>
+      <li>About</li>
+      <li>Services</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  
+  <h2>Welcome to Our Website</h2>
+
+  <!-- Main Section -->
+  
+
+  <!-- Article Section -->
+  <article>
+    <h3>Article Title</h3>
+    <p>tabisha chouhan website
+    </p>
+    <p>stay connectd</p>
+  </article>
+
+</body>
+</html>

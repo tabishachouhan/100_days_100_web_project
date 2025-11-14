@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Selector Assignment</title>
+
+  <style>
+    /* Universal selector - apply a common font to all */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    /* Grouping selectors - same padding/margin for header & footer */
+    header, footer {
+      padding: 15px 0;
+      margin: 10px 0;
+    }
+
+    /* ID selector for header - background color */
+    #header {
+      background-color: #f8f9fa;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* Navigation styling */
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      gap: 30px;
+    }
+
+    /* Class selector - style navigation links */
+    .nav-link {
+      text-decoration: none;
+      color: #555;
+      font-size: 1.1rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+
+    /* Pseudo-class - hover effect */
+    .nav-link:hover {
+      background-color: #a3d8f4;
+      color: #004e7c;
+    }
+
+    /* Pseudo-class - first item styled differently */
+    nav ul li:first-child .nav-link {
+      color: #0077b6;
+      font-weight: 700;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background-color: #e9ecef;
+      color: #333;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Header with navigation -->
+  <header id="header">
+    <nav>
+      <ul>
+        <li><a href="#" class="nav-link">Home</a></li>
+        <li><a href="#" class="nav-link">Services</a></li>
+        <li><a href="#" class="nav-link">Projects</a></li>
+        <li><a href="#" class="nav-link">Team</a></li>
+        <li><a href="#" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Dummy content -->
+  <main style="text-align:center; padding:50px;">
+    <h2>Welcome to Our Website!</h2>
+    <p>Explore our services and learn more about our team.</p>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyCompany — All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

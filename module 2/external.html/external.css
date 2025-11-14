@@ -1,0 +1,12 @@
+body{
+background-color: aqua;
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow'';
+
+}
+p{
+    border: dashed;
+    border-style: double;
+
+}
