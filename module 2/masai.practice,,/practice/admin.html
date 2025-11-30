@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACK BUTTON -->
+  <button onclick="window.location.href='index.html'" class="btn small" style="margin: 15px;">
+    ⬅ Back to Home
+  </button>
+
+  <h1 class="center">Book Management</h1>
+
+  <div class="container">
+
+    <h2>Add Book</h2>
+
+    <input id="title" type="text" placeholder="Book Title">
+    <input id="author" type="text" placeholder="Author">
+
+    <select id="category">
+      <option value="Fiction">Fiction</option>
+      <option value="Comedy">Comedy</option>
+      <option value="Technical">Technical</option>
+    </select>
+
+    <button id="addBook" class="btn">Add Book</button>
+
+    <div style="margin-top:20px;">
+      <button id="sortAZ" class="btn small">Sort A → Z</button>
+      <button id="sortZA" class="btn small">Sort Z → A</button>
+    </div>
+
+    <select id="filterCategory" class="filter">
+      <option value="All">All Categories</option>
+      <option value="Fiction">Fiction</option>
+      <option value="Comedy">Comedy</option>
+      <option value="Technical">Technical</option>
+    </select>
+
+  </div>
+
+  <h2 class="center">Books</h2>
+  <div id="bookList" class="grid"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

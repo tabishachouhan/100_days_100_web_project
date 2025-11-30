@@ -1,0 +1,27 @@
+<title>Login Page</title>
+<body>
+    <input id="username" placeholder="Enter username"><br>
+    <input id="password" type="password" placehpolder="Enter password"><br><br>
+    <button onclick="login()">login</button>
+    <p id="msg"></p>
+<script>
+    function login(){
+        let u=document.getElementById("username").value;
+        let p=document.getElementById("password").value;
+        if(u==="" && p===""){
+            document.getElementById("msg").innerHTML="please enter valid";
+            
+            
+        }
+        else
+        {
+            sessionStorage.setItem("loggedinUser",u);
+            window.location.href="dasboard.html";
+
+        }
+        
+    }
+
+</script>
+</body>
+

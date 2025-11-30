@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin page</title>
+</head>
+<body>
+    <div>
+        <h1>Welocome to Admin Page</h1>
+        <button onclick="window.location.href='index.html'">Go back to Home page</button>
+    </div>
+
+    <form id="bookForm">
+        
+        <input type="text" id="title" placeholder="Enter Book Tittle" required>
+        <input type="text" id="author" placeholder="Enter Author Name" required>
+        <select id="category">
+            <option value="fiction">Fiction</option>
+            <option value="comedy">Comedy</option>
+            <option value="technical">Technical</option>
+        </select>
+        <button type="submit">Add Book</button>
+    </form>
+
+    <div>
+        <button>Ascending</button>
+        <button>Descending</button>
+    </div>
+
+
+
+    <div id="bookList"></div>
+    
+    
+</body>
+<script>
+    let books=[];
+
+
+
+
+    document.getElementById('bookForm').addEventListener("submit",(event)=>{
+        event.preventDefault();
+
+        let book= {
+            title: document.getElementById('title').value,
+            author: document.getElementById('author').value,
+            category: document.getElementById('category').value
+            
+        }
+
+        books.push(book);
+        renderBooks(books)
+
+
+
+
+
+
+    });
+
+
+    function renderBooks(data){
+        let list= document.getElementById("bookList")
+        list.innerHTML="";
+
+        data.forEach((book,index)=> {
+            let card= document.createElement("div");
+            card.className="card";
+
+            let title=docoment.createElement("h3");
+            title.innerText=book.title;
+
+            let author=docoment.createElement("h3");
+            title.innerText=book.author;
+
+            let category=docoment.createElement("h3");
+            title.innerText=book.category;
+
+            card.appendChild(tittle);
+            card.appendChild(author);
+            card.appendChild(category);
+
+            list.appendChild(card)
+            
+            
+        }
+    )
+        
+    
+    };
+    function renderBooks(data){
+        
+    }
+
+
+
+    function deleteBook(i){
+        books.splice(i,1);
+        renderBooks(books)
+
+    }
+
+
+
+    
+</script>
+
+</html>
